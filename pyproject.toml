@@ -1,0 +1,22 @@
+[project]
+name = "grok-search-mcp"
+version = "0.1.0"
+description = "MCP server that proxies web search through Grok Build CLI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND (Apache-2.0 OR BSD-2-Clause)"
+authors = [
+    {name="Epiphany" , email="yahoo_kf@foxmail.com"}
+]
+
+
+[project.scripts]
+grok-search-mcp = "grok_search_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/grok_search_mcp"]
+
