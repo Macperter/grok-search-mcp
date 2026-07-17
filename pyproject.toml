@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mcp-grok-websearch"
-version = "0.1.0"
+version = "0.1.2"
 description = "MCP server that exposes Grok Build CLI's built-in web_search as an MCP tool"
 readme = "README.md"
 license = { text = "MIT" }
